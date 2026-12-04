@@ -1,6 +1,6 @@
 """
 apply_all.py
-------------
+-------
 Reads account details from a private Google Sheet and applies
 a specific IPO (identified by scrip) for every account.
 
